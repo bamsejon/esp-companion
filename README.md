@@ -76,7 +76,7 @@ The brain (FastAPI server with KB-Whisper + Ollama + Piper) lives in a separate 
 - [x] **v0.5** — Mic + STT + wake-word "Hej Gunde"
 - [x] **v1** — Piper TTS + mood-state + face-animation
 - [x] **v1.5** — Audio out via MAX98357A (no longer needs Mac speaker)
-- [ ] **v1.6** — Vision (Pi Zero 2 W + Pi Camera v2 → face-detection → wake-on-presence)
+- [x] **v1.6** — Vision (Pi Zero 2 W + Pi Camera v2 → YuNet face-detection → proactive greeting "Hej Jon" when user appears after >30s away)
 - [ ] **v1.7** — Movement (SG90 micro servos + bench PSU → wave, head tilt, nod)
 - [ ] **v1.8** — Mood glow (NeoPixel ring around the display)
 - [ ] **v2** — Premium voice (F5-TTS Swedish on a proper GPU)
